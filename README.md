@@ -79,6 +79,22 @@ I have hands-on practice with:
 - Tidio
 - Shopify
 
+### 4. CRM & Sales Support Simulation
+
+**Project:** [View Project](crm-and-sales-support-simulation.md)
+
+A practical HubSpot CRM simulation demonstrating how to organise customer information, manage potential sales leads, record customer enquiries and schedule follow-ups.
+
+**Skills demonstrated:**
+- HubSpot CRM practice
+- Contact and lead management
+- Sales pipeline tracking
+- Customer enquiry management
+- Follow-up scheduling
+- Customer relationship management
+- Professional communication
+- Sales support and organisation
+  
 ## Core Skills
 
 - Customer Service and Customer Experience
