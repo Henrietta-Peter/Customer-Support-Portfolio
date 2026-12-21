@@ -32,6 +32,27 @@ A practical simulation covering common customer support situations, including:
 - Escalation management
 - Customer follow-up
 
+### 2. Customer Support Knowledge Base
+
+**Project:** [View Project](customer-support-knowledge-base.md)
+
+A practical knowledge base developed for a fictional e-commerce business, ShopEase. It contains customer FAQs, help-centre articles and troubleshooting guides designed to improve customer self-service and support experiences.
+
+**Contents:**
+- Frequently asked questions (FAQs)
+- Failed payment troubleshooting
+- Delayed order assistance
+- Product exchange instructions
+- Customer support standards
+
+**Skills demonstrated:**
+- Customer support documentation
+- Knowledge base development
+- Written communication
+- Customer education
+- Troubleshooting
+- Problem-solving
+
 ## Tools & Platforms
 
 I have hands-on practice with:
