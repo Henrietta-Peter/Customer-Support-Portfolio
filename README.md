@@ -94,7 +94,23 @@ A practical HubSpot CRM simulation demonstrating how to organise customer inform
 - Customer relationship management
 - Professional communication
 - Sales support and organisation
-  
+
+  ### 5. Professional Email & Customer Communication Portfolio
+
+**Project:** [View Project](professional-email-and-customer-communication-portfolio.md)
+
+A practical customer communication portfolio demonstrating professional email writing, complaint handling, customer onboarding, follow-up communication, service recovery and internal issue escalation.
+
+**Skills demonstrated:**
+- Professional email writing
+- Customer complaint resolution
+- Customer onboarding
+- Customer follow-up
+- Service recovery
+- Internal escalation reporting
+- Customer relationship management
+- Written communication
+
 ## Core Skills
 
 - Customer Service and Customer Experience
