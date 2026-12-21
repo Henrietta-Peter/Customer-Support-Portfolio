@@ -14,7 +14,7 @@ My goal is to demonstrate practical customer support skills through realistic sc
 
 ### 1. Customer Support Ticket Management Simulation
 
-**Project:** [View Project](ticket_management_simulation.md)
+**Project:** [View Project](ticket-management-simulation.md)
 
 A practical simulation covering common customer support situations, including:
 
