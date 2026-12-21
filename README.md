@@ -53,6 +53,21 @@ A practical knowledge base developed for a fictional e-commerce business, ShopEa
 - Troubleshooting
 - Problem-solving
 
+### 3. Shopify Customer Support Simulation
+
+**Project:** [View Project](shopify-customer-support-simulation.md)
+
+A practical e-commerce customer support simulation exploring Shopify-related workflows, including order management, refunds, returns, payment enquiries, inventory checks and customer account assistance.
+
+**Skills demonstrated:**
+- Shopify order management concepts
+- E-commerce customer support
+- Order tracking and fulfilment
+- Refund and return enquiries
+- Payment issue investigation
+- Product and inventory enquiries
+- Customer communication and problem-solving
+  
 ## Tools & Platforms
 
 I have hands-on practice with:
