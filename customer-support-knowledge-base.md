@@ -5,7 +5,6 @@
 
 This project demonstrates my ability to create clear, helpful and customer-friendly support documentation for an e-commerce business.
 
-ShopEase is a fictional online retail store created for this practical simulation.
 
 The knowledge base contains frequently asked questions, customer help articles and troubleshooting instructions designed to improve customer experience and encourage self-service support.
 
