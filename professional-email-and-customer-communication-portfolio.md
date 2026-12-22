@@ -1,7 +1,7 @@
 # Professional Email & Customer Communication Portfolio
 
 **Project:** Customer Communication and Email Support
-**Company:** NovaMart Online Store (Fictional Company)
+**Company:** NovaMart Online Store 
 **Project Type:** Practical Portfolio Simulation
 
 ## 1. Project Overview
@@ -10,7 +10,7 @@ This project demonstrates the ability to communicate professionally with custome
 
 It covers customer complaint resolution, follow-up communication, customer onboarding, service recovery and internal escalation reporting.
 
-The examples use a fictional e-commerce business, NovaMart Online Store.
+The examples use a e-commerce business, NovaMart Online Store.
 
 ## 2. Customer Complaint Resolution
 
