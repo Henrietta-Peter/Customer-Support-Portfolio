@@ -1,14 +1,14 @@
 # CRM & Sales Support Simulation
 
 **Project:** HubSpot CRM Practice  
-**Company:** BrightWave Solutions (Fictional Company)  
+**Company:** BrightWave Solutions   
 **Project Type:** Practical Portfolio Simulation
 
 ## 1. Project Overview
 
 This project demonstrates how a customer support and sales support representative can use a CRM system to organise customer information, track sales enquiries, manage follow-ups and maintain clear communication with potential customers.
 
-The simulation uses a fictional software company, BrightWave Solutions, which provides business management software to small businesses.
+The simulation uses a software company, BrightWave Solutions, which provides business management software to small businesses.
 
 ## 2. Customer and Lead Management
 
@@ -21,8 +21,6 @@ The following examples demonstrate how customer enquiries and potential sales le
 | Grace Thompson | Comparing software options | Qualified Lead | Follow up in two days |
 | Michael Brown | Asked about subscription plans | Contacted | Share plan details |
 | Linda Adams | Interested but not ready to buy | Follow-up | Check back next week |
-
-*All customer names and interactions are fictional.*
 
 ## 3. Sample Customer Communication
 
