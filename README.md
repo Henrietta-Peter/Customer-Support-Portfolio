@@ -181,6 +181,24 @@ A practical customer retention simulation demonstrating how to manage cancellati
 - Follow-up management
 - Problem-solving
 
+### 10. SaaS Customer Success & Product Support Simulation
+
+**Project:** [View Project](saas-customer-success-and-product-support.md)
+
+A practical SaaS support simulation demonstrating customer onboarding, product guidance, basic troubleshooting, subscription enquiries and product feedback management.
+
+**Skills demonstrated:**
+- SaaS customer support
+- Customer onboarding
+- Product education
+- Technical troubleshooting
+- Subscription support
+- Feature explanation
+- Customer success communication
+- Product feedback management
+- Issue tracking
+- Cross-functional collaboration
+
 ## Core Skills
 
 - Customer Service and Customer Experience
