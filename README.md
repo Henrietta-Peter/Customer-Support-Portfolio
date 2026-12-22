@@ -163,6 +163,24 @@ A practical remote support workflow simulation demonstrating how to organise dai
 - Remote collaboration
 - End-of-day reporting
 
+### 9. Customer Retention & Relationship Management
+
+**Project:** [View Project](customer-retention-and-relationship-management.md)
+
+A practical customer retention simulation demonstrating how to manage cancellation requests, address dissatisfied customers, collect feedback, maintain positive customer relationships and identify opportunities to improve customer loyalty.
+
+**Skills demonstrated:**
+- Customer retention support
+- Customer relationship management
+- Customer feedback collection
+- Complaint handling
+- Service recovery
+- Active listening
+- Customer engagement
+- Subscription support
+- Follow-up management
+- Problem-solving
+
 ## Core Skills
 
 - Customer Service and Customer Experience
