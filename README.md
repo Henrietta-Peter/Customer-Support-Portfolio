@@ -111,6 +111,23 @@ A practical customer communication portfolio demonstrating professional email wr
 - Customer relationship management
 - Written communication
 
+### 6. Live Chat Customer Support Simulation
+
+**Project:** [View Project](live-chat-customer-support-simulation.md)
+
+A practical live chat support simulation demonstrating real-time customer communication, complaint handling, troubleshooting, order enquiries and escalation management using Intercom and Tidio.
+
+**Skills demonstrated:**
+- Live chat customer support
+- Real-time written communication
+- Customer complaint handling
+- De-escalation
+- Basic troubleshooting
+- Conversation management
+- Issue prioritisation
+- Escalation management
+- Customer data protection
+
 ## Core Skills
 
 - Customer Service and Customer Experience
