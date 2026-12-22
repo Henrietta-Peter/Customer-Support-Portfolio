@@ -128,6 +128,23 @@ A practical live chat support simulation demonstrating real-time customer commun
 - Escalation management
 - Customer data protection
 
+### 7. Customer Support Reporting & Performance Analysis
+
+**Project:** [View Project](customer-support-reporting-and-performance-analysis.md)
+
+A practical customer support reporting simulation demonstrating how to organise support data, calculate performance metrics, analyse customer satisfaction, monitor ticket resolution and identify opportunities to improve customer service operations.
+
+**Skills demonstrated:**
+- Customer support reporting
+- Data organisation and interpretation
+- Customer satisfaction analysis
+- Ticket performance monitoring
+- Basic percentage calculations
+- Issue categorisation
+- Service improvement recommendations
+- Operational reporting
+- Problem-solving
+
 ## Core Skills
 
 - Customer Service and Customer Experience
