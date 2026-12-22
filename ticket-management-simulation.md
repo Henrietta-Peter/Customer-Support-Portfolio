@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-This project demonstrates my practical approach to managing customer support tickets in a fictional e-commerce business.
+This project demonstrates my practical approach to managing customer support tickets in an e-commerce business.
 
 It covers common customer enquiries, complaint handling, ticket prioritisation, problem-solving, professional communication and escalation procedures.
 
