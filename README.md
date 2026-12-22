@@ -145,6 +145,24 @@ A practical customer support reporting simulation demonstrating how to organise 
 - Operational reporting
 - Problem-solving
 
+### 8. Remote Customer Support Operations & Workflow Management
+
+**Project:** [View Project](remote-customer-support-operations-and-workflow.md)
+
+A practical remote support workflow simulation demonstrating how to organise daily responsibilities, prioritise customer enquiries, manage outstanding tasks, coordinate with internal departments and prepare end-of-day reports.
+
+**Skills demonstrated:**
+- Remote customer support operations
+- Daily workload organisation
+- Task prioritisation
+- Time management
+- Customer support documentation
+- Internal team communication
+- Escalation management
+- Follow-up coordination
+- Remote collaboration
+- End-of-day reporting
+
 ## Core Skills
 
 - Customer Service and Customer Experience
